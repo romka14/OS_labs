@@ -43,8 +43,7 @@ int read_stdin_line(char *buffer, int size, int *eof) {
     char c;
 
     while (len < size - 1) {
-        if (!ReadFile(std_in, &c, 1, &read_count, NULL) || read_count == 0 ||
-            c == 0x1A) {
+        if (!ReadFile(std_in, &c, 1, &read_count, NULL) || read_count == 0 || c == 0x1A) {
             *eof = 1;
             break;
         }

@@ -1,0 +1,69 @@
+[
+  {
+    "test": "valid values and truncation",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "invalid numbers and overflow",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\nInvalid input, expected integers\nInvalid input, expected integers\nInvalid input, expected integers\nInvalid input, expected integers\n"
+  },
+  {
+    "test": "division by zero stops both processes",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\nDivision by zero. Terminating.\n"
+  },
+  {
+    "test": "long line across mapping chunks",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "EOF without newline",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "EOF exactly at chunk boundary",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "empty input after filename",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "CRLF and tabs",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "embedded zero rejected",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\nInvalid input, expected integers\n"
+  },
+  {
+    "test": "missing output directory",
+    "exit_code": 1,
+    "output": "Enter file name: Child initialization failed, error code 3\n"
+  },
+  {
+    "test": "200 random reference comparisons",
+    "exit_code": 0,
+    "output": "Enter file name: Enter numbers (Ctrl+Z to finish):\n"
+  },
+  {
+    "test": "empty filename",
+    "exit_code": 1
+  },
+  {
+    "test": "forced termination of parent",
+    "passed": true
+  },
+  {
+    "test": "forced termination of child",
+    "passed": true
+  }
+]
